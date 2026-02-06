@@ -1,4 +1,4 @@
-# Personal Portfolio | Ng Yew Seng
+# Personal Portfolio | Eric Andrew
 
 A premium, fully functional personal portfolio web application built with a focus on aesthetics, responsiveness, and performance.
 
@@ -43,8 +43,8 @@ You can view the project by cloning the repository and opening `index.html` in y
 3. Open `index.html` in your preferred browser.
 
 ## 👤 Author
-**Ng Yew Seng**  
+**Eric Andrew**  
 Vibe Coder | Creative Technologist | Frontend Engineer
 
 ---
-*Built with ❤️ by Ng Yew Seng.*
+*Built with ❤️ by Eric Andrew.*

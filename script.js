@@ -1,6 +1,6 @@
 /**
  * Personal Portfolio - script.js
- * Owner: Ng Yew Seng
+ * Owner: Eric Andrew
  * Role: Vibe Coder
  */
 
