@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ng Yew Seng | Vibe Coder</title>
+    <meta name="description" content="Personal portfolio of Ng Yew Seng, a Vibe Coder specializing in Creative Technology and Frontend Engineering.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Theme Toggle -->
+    <div class="theme-switch-wrapper">
+        <label class="theme-switch" for="checkbox">
+            <input type="checkbox" id="checkbox" />
+            <div class="slider round">
+                <i class="fas fa-moon"></i>
+                <i class="fas fa-sun"></i>
+            </div>
+        </label>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <a href="#home">Ng Yew Seng</a>
+            </div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div id="hero-canvas-container"></div>
+        <div class="container hero-content">
+            <h1 class="reveal">Hi, I'm <span class="highlight">Ng Yew Seng</span></h1>
+            <h2 class="reveal">I am a <span id="typing-text"></span><span class="cursor">|</span></h2>
+            <p class="reveal">Blending creativity and code to build digital experiences that resonate. I bridge the gap between design and development with a "vibe-first" approach.</p>
+            <div class="hero-btns reveal">
+                <a href="#projects" class="btn btn-primary">View Projects</a>
+                <a href="#contact" class="btn btn-secondary">Contact Me</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title reveal">About Me</h2>
+            <div class="about-grid">
+                <div class="about-text reveal">
+                    <p>I am a <strong>Creative Technologist</strong> and <strong>Frontend Engineer</strong>, often known in the community as a <em>Vibe Coder</em>. My passion lies at the intersection of aesthetic design and robust architecture.</p>
+                    <p>With a background in computer science and a keen eye for detail, I specialize in building highly interactive, performant, and visually stunning web applications. I believe that every line of code should contribute to the "vibe" of the user experience.</p>
+                    <p>Outside of coding, you can find me exploring modern art galleries, experimenting with generative art, or hunting for the perfect cup of specialty coffee.</p>
+                    <div class="education">
+                        <h3>Education</h3>
+                        <p><i class="fas fa-graduation-cap"></i> Diploma with Merit in Information Technology, Singapore Polytechnic</p>
+                    </div>
+                </div>
+                <div class="about-image reveal">
+                    <div class="image-wrapper">
+                        <!-- Placeholder for a personal photo or abstract illustration -->
+                        <div class="placeholder-img">
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title reveal">My Expertise</h2>
+            <div class="skills-grid">
+                <div class="skill-category reveal">
+                    <h3>Frontend</h3>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>HTML/CSS/JS</span>
+                            <span>95%</span>
+                        </div>
+                        <div class="progress-line" data-progress="95%">
+                            <span></span>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>React / Next.js</span>
+                            <span>90%</span>
+                        </div>
+                        <div class="progress-line" data-progress="90%">
+                            <span></span>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>Three.js / Canvas</span>
+                            <span>80%</span>
+                        </div>
+                        <div class="progress-line" data-progress="80%">
+                            <span></span>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category reveal">
+                    <h3>Backend & Tools</h3>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>Node.js / Express</span>
+                            <span>75%</span>
+                        </div>
+                        <div class="progress-line" data-progress="75%">
+                            <span></span>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>Git / Docker</span>
+                            <span>85%</span>
+                        </div>
+                        <div class="progress-line" data-progress="85%">
+                            <span></span>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>Figma / Adobe Suite</span>
+                            <span>90%</span>
+                        </div>
+                        <div class="progress-line" data-progress="90%">
+                            <span></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title reveal">Featured Projects</h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card reveal">
+                    <div class="project-img">
+                        <div class="placeholder-project-img purple-gradient">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Aether Dash</h3>
+                        <p>An AI-powered productivity dashboard that uses NLP to categorize tasks and predict your peak focus hours.</p>
+                        <ul class="tech-stack">
+                            <li>JavaScript</li>
+                            <li>OpenAI API</li>
+                            <li>Chart.js</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="#" class="btn-link"><i class="fas fa-external-link-alt"></i> Demo</a>
+                            <a href="#" class="btn-link"><i class="fab fa-github"></i> Source</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="project-card reveal">
+                    <div class="project-img">
+                        <div class="placeholder-project-img blue-gradient">
+                            <i class="fas fa-comments"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Pulse Chat</h3>
+                        <p>Real-time messaging platform with end-to-end encryption and custom-built socket implementation for low latency.</p>
+                        <ul class="tech-stack">
+                            <li>Node.js</li>
+                            <li>WebSocket</li>
+                            <li>WebCrypto API</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="#" class="btn-link"><i class="fas fa-external-link-alt"></i> Demo</a>
+                            <a href="#" class="btn-link"><i class="fab fa-github"></i> Source</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="project-card reveal">
+                    <div class="project-img">
+                        <div class="placeholder-project-img sea-gradient">
+                            <i class="fas fa-wallet"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Vibe Flow Expenses</h3>
+                        <p>Smart expense tracker that categorizes spending based on emotional impact, helping users spend mindfully.</p>
+                        <ul class="tech-stack">
+                            <li>React</li>
+                            <li>PWA</li>
+                            <li>IndexedDB</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="#" class="btn-link"><i class="fas fa-external-link-alt"></i> Demo</a>
+                            <a href="#" class="btn-link"><i class="fab fa-github"></i> Source</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 4 -->
+                <div class="project-card reveal">
+                    <div class="project-img">
+                        <div class="placeholder-project-img fire-gradient">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Lumina Viz</h3>
+                        <p>Interactive 3D data visualization tool built for visualizing complex crypto-economic datasets in the browser.</p>
+                        <ul class="tech-stack">
+                            <li>Three.js</li>
+                            <li>D3.js</li>
+                            <li>WebGL</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="#" class="btn-link"><i class="fas fa-external-link-alt"></i> Demo</a>
+                            <a href="#" class="btn-link"><i class="fab fa-github"></i> Source</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title reveal">Professional Journey</h2>
+            <div class="timeline">
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2024 - Present</div>
+                    <div class="timeline-content">
+                        <h3>Lead Vibe Coder (Freelance)</h3>
+                        <h4>Self-Employed</h4>
+                        <p>Collaborating with startups to define their digital aesthetic and implement high-end frontend solutions using cutting-edge web technologies.</p>
+                        <p><strong>Tech:</strong> Next.js, Framer Motion, GSAP, WebGL</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2022 - 2024</div>
+                    <div class="timeline-content">
+                        <h3>Creative Web Engineer</h3>
+                        <h4>Synth Wave Digital</h4>
+                        <p>Designed and developed interactive marketing sites and immersive product experiences. Improved page load times by 40% through code splitting.</p>
+                        <p><strong>Tech:</strong> React, Three.js, SCSS, Node.js</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2020 - 2022</div>
+                    <div class="timeline-content">
+                        <h3>Junior Frontend Developer</h3>
+                        <h4>Pixel Perfect Solutions</h4>
+                        <p>Maintained a suite of internal dashboards. Transitioned legacy jQuery components to modern React functional components.</p>
+                        <p><strong>Tech:</strong> HTML5, CSS3, JavaScript, React</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title reveal">Get In Touch</h2>
+            <div class="contact-grid">
+                <div class="contact-info reveal">
+                    <h3>Let's talk vibes.</h3>
+                    <p>Have a project in mind or just want to chat about creative coding? Drop me a message!</p>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>ngyewseng.dev@example.com</span>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Singapore</span>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form-container reveal">
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                            <span class="error-msg" id="name-error">Please enter your name</span>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                            <span class="error-msg" id="email-error">Please enter a valid email</span>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                            <span class="error-msg" id="message-error">Please enter a message</span>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+                    </form>
+                    <div id="form-success" class="success-msg">
+                        <i class="fas fa-check-circle"></i> Message sent successfully! I'll get back to you soon.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2026 Ng Yew Seng. Built with <i class="fas fa-heart"></i> and many vibes.</p>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#projects">Projects</a>
+                </div>
+            </div>
+        </div>
+        <a href="#home" class="back-to-top" id="back-to-top">
+            <i class="fas fa-arrow-up"></i>
+        </a>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
